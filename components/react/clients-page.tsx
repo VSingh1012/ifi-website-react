@@ -1,4 +1,4 @@
-import data from "../../static/data/clients.json";
+import data from "../../static/data/updated-clients.json";
 import { ExperienceList } from "./experience-list";
 export default function ClientsPage() {
   const projects = [...data.projects.internal, ...data.projects.external];

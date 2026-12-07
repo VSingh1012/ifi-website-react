@@ -1,7 +1,7 @@
 export default function ContactPage() {
   return (
     <>
-      <div className="breadcrumb">
+      <div className="contact-breadcrumb">
         <a href="/">Home</a> / <span>Contact Us</span>
       </div>
       <main className="contact-container">
@@ -10,7 +10,7 @@ export default function ContactPage() {
           Drop us a message through the form below and we&apos;ll get back to
           you
         </p>
-        <form method="post" action="#INSERT HERE">
+        <form>
           <div className="input-wrapper">
             <input
               type="text"
@@ -41,6 +41,11 @@ export default function ContactPage() {
             />
           </div>
           <textarea
+            style={{
+              marginTop : 10,
+              fontFamily : "sans-serif",
+              fontWeight : "normal"
+            }}
             className="form-input"
             id="message"
             name="message"
@@ -50,7 +55,7 @@ export default function ContactPage() {
             required
             aria-label="Your Message"
           />
-          <button name="submit" type="submit" className="form-btn">
+          <button onClick={() => alert("This functionality has not been wired in yet!")} name="submit" type="submit" className="form-btn">
             <span>Send Message</span>
           </button>
         </form>

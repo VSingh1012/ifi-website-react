@@ -133,20 +133,22 @@ header {
 /* ===========================
     Breadcrumb
 =========================== */
-.breadcrumb {
+.contact-breadcrumb {
     max-width: 960px;
-    margin: 80px auto 12px auto;
+    margin: 40px auto 12px;
     padding: 0 16px;
     font-size: 13px;
+    border: #e5e7eb;
+    border-width: 1px;
     color: #9ca3af;
 }
 
-.breadcrumb a {
+.contact-breadcrumb a {
     color: #9ca3af;
     text-decoration: none;
 }
 
-.breadcrumb span {
+.contact-breadcrumb span {
     color: #f9fafb;
     font-weight: 600;
 }
@@ -386,7 +388,7 @@ textarea.form-input {
         margin: 8px 0;
     }
 
-    .breadcrumb {
+    .contact-breadcrumb {
         margin-top: 70px;
     }
 

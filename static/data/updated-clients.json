@@ -69,7 +69,8 @@
         "type": "External Project",
         "description": "Develops custom software through human-centered design and collaborative innovation.",
         "thumbLetter": "M",
-        "link": "https://menlo.com"
+        "thumbImage" : "/static/images/clients/menlo.jpg",
+        "link": "https://menloinnovations.com/"
       },
       {
         "name": "MTutor",
