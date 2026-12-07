@@ -585,3 +585,47 @@ h1 {
     font-size: 0.9rem;
   }
 }
+
+/* Timeline alignment fixes */
+
+.timeline-wrapper {
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+  margin-top: 2rem;
+}
+
+.timeline {
+  width: max-content;
+  min-width: 100%;
+  box-sizing: border-box;
+  min-height: 560px;
+  padding: 0 1.5rem;
+  gap: 1.5rem;
+}
+
+.timeline-item {
+  flex: 0 0 200px;
+  min-width: 200px;
+  padding: 0;
+}
+
+.timeline-dot {
+  display: block;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+}
+
+.timeline-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+}
+
+.timeline::before {
+  transform: translateY(-50%);
+}
+
+.timeline-card:hover {
+  transform: translateX(-50%);
+}
