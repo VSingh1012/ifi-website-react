@@ -27,8 +27,9 @@ export default function RecruitmentPage() {
             </h2>
             {data.apply?.url && (
               <div className="apply-wrapper">
+                {/* TODO: Add the apply functionality, wire in the button with corresponding google form link or external URL. */}
                 <a
-                  href={data.apply.url}
+                  onClick={() => alert("Apply functionality has not been implemented yet!")}
                   className="apply-button"
                   target="_blank"
                   rel="noopener noreferrer"

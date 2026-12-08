@@ -30,13 +30,6 @@
         "description": "Our homepage website you're on right now! Built to showcase our work and make it easy to get in touch.",
         "thumbLetter": "IFI",
         "thumbImage": "/static/images/IFI_logo.png"
-      },
-      {
-        "name": "Lore",
-        "type": "Internal Project",
-        "description": "A recreational social media platform dedicated to emphasizing group connection through fun and enriching activities!",
-        "thumbLetter": "L",
-        "thumbImage": "/static/images/clients/datadashboard.png"
       }
     ],
     "external": [
